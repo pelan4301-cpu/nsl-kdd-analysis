@@ -1,0 +1,18 @@
+venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.egg-info/
+dist/
+build/
+.DS_Store
+Thumbs.db
+
+# 旧实验文件
+algo.py
+preprocess.py
+params.json
+results.csv
+charts/
+已处理数据/
